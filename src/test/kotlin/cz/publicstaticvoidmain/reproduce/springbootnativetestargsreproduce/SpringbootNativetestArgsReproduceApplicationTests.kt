@@ -14,6 +14,7 @@ class SpringbootNativetestArgsReproduceApplicationTests {
     }
 
     companion object {
+        // with static args values I can use @SpringBootTest, but not in this case
         fun randomValueNotSuitableForAnnotationValue() = Uuid.random().toString()
     }
 }
